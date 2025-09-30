@@ -165,3 +165,8 @@ LOGGING = {
         },
     }
 }
+
+# Bootstrap One Page Wonderの設定
+STATICFILES_DIRS = (
+    os.path.join(BASE_DIR, 'static'),
+)
