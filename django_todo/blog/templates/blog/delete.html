@@ -1,0 +1,16 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+<p>以下の記事を削除します。</p>
+<table class="table">
+    <tr><th>タイトル:</th><td>{{ object.title }}</td></tr>
+    <tr><th>本文:</th><td>{{ object.content }}</td></tr>
+    <tr><th>作成日時:</th><td>{{ object.created_at }}</td></tr>
+    <tr><th>更新日時:</th><td>{{ object.updated_at }}</td></tr>
+</table>
+<form method="post">
+    {% csrf_token %}
+    <input type="submit" value="削除" class="btn btn-danger mt-2">
+    <a href="{% url 'blog:index' %}">戻る</a>
+</form>
+{% endblock %}

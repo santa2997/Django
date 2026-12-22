@@ -1,0 +1,13 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+<form method="post">
+    {% csrf_token %}
+    <table class="table">
+        {{ form.as_table }}
+    </table>
+    <input type="submit" value="完了" class="btn btn-success mt-2">
+    <a href="{% url 'blog:index' %}">戻る</a>
+</form>
+
+{% endblock %}

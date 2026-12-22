@@ -1,0 +1,15 @@
+{% load django_bootstrap5 %}
+
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="utf-8">
+        <title>Hello!</title>
+        {% bootstrap_css %}
+        {% bootstrap_javascript %}
+    </head>
+    <body class="container">
+        <h2 class="display-4 text-primary">Hello, {{ user }} !</h2>
+        {% block content %}{% endblock %}
+    </body>
+</html>
