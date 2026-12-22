@@ -1,8 +1,0 @@
-.vscode
-
-django_venv/djangotutorial/
-django_venv/Include/
-django_venv/Lib/
-django_venv/Scripts/
-
-backup/
