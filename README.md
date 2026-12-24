@@ -3,13 +3,13 @@ CRUD機能を搭載した簡単なToDo管理アプリ
 
 # Installation
 ```bash
-cd ~/Djano/django_todo
+cd ~/Djano-main/todo
 pip install -r requirements.txt
 ```
 
 # Usage
 ```bash
-cd ~/Djano/django_todo
+cd ~/Djano-main/todo
 python manage.py makemigrations
 python manage.py migrate
 python manaege.py runserver

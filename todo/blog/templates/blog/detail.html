@@ -1,0 +1,15 @@
+{% extends 'blog/base.html' %}
+
+{% block content %}
+<a href="{% url 'blog:index' %}">戻る</a>
+<table class="table">
+    <tr><th>タイトル:</th><td>{{ object.title }}</td></tr>
+    <tr><th>本文:</th><td>{{ object.content }}</td></tr>
+    <tr><th>作成日時:</th><td>{{ object.created_at }}</td></tr>
+    <tr><th>更新日時:</th><td>{{ object.updated_at }}</td></tr>
+</table>
+<div style="text-align: left;">
+    <a class="btn btn-success mb-3" href="{% url 'blog:update' object.pk %}">編集</a>
+    <a class="btn btn-danger ml-2 mb-3" href="{% url 'blog:delete' object.pk %}">削除</a>
+</div>
+{% endblock %}
