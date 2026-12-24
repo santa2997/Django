@@ -10,6 +10,7 @@ pip install -r requirements.txt
 # Usage
 ```bash
 cd ~/Djano/django_todo
+python manage.py makemigrations
 python manage.py migrate
 python manaege.py runserver
 http://127.0.0.1:8000にアクセス
