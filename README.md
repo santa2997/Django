@@ -12,7 +12,7 @@ pip install -r requirements.txt
 cd ~/Djano-main/todo
 python manage.py makemigrations
 python manage.py migrate
-python manaege.py runserver
+python manage.py runserver
 http://127.0.0.1:8000にアクセス
 ユーザー登録をして利用開始
 ```
