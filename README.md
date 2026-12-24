@@ -1,4 +1,5 @@
-ToDo管理アプリ
+CRUD機能を搭載した簡単なToDo管理アプリ
+![alt text](image.png)
 
 # Installation
 ```bash
@@ -11,5 +12,6 @@ pip install -r requirements.txt
 cd ~/Djano/django_todo
 python manage.py migrate
 python manaege.py runserver
-http://127.0.0.1:8000にアクセスしユーザー登録をして利用開始
+http://127.0.0.1:8000にアクセス
+ユーザー登録をして利用開始
 ```
